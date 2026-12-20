@@ -1,6 +1,7 @@
 import React from 'react';
 import { useLang } from '../i18n';
 import ceremonie from '../images/ceremonie.jpg';
+import logoIae from '../images/logo-iae.jpg';
 
 const Education = () => {
   const { t } = useLang();
@@ -23,7 +24,7 @@ const Education = () => {
       institution: 'IAE Montpellier',
       period: t('2024 - 2026 · Diplômée', '2024 - 2026 · Graduated'),
       description: t('Double diplôme suivi en parallèle du Master IA, pour allier expertise technique et management.', 'Double degree taken alongside the AI Master\'s, combining technical expertise and management.'),
-      image: undefined as string | undefined
+      image: logoIae as string | undefined
     },
     {
       degree: t('Bachelor en Informatique', 'Bachelor\'s in Computer Science'),
@@ -117,7 +118,7 @@ const Education = () => {
                   </span>
                 )}
                 {'image' in edu && edu.image && (
-                  <img src={edu.image} alt={edu.institution} className="w-full h-40 object-cover rounded-md mb-3" />
+                  <img src={edu.image} alt={`Logo ${edu.institution}`} className="w-full h-32 object-contain bg-white rounded-md mb-3" />
                 )}
                 <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-2">
                   <h4 className="text-lg font-bold text-gray-800">{edu.degree}</h4>
