@@ -11,7 +11,7 @@ const Footer = () => {
           <div className="mb-6 md:mb-0">
             <h3 className="text-2xl font-bold mb-2">Nina SALHI</h3>
             <p className="text-gray-400">
-              Consultante Data & IA
+              Diplômée en Data, IA & Management
             </p>
           </div>
           
