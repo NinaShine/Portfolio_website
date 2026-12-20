@@ -4,11 +4,13 @@ import { FileText, Github, Linkedin, Mail, ChevronLeft, ChevronRight } from 'luc
 import image1 from '../images/image1.png'; 
 import image2 from '../images/image2.png';
 import image3 from '../images/image3.png';
+import diplome1 from '../images/diplome1.jpg';
+import diplome2 from '../images/diplome2.jpg';
 
 const About = () => {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
-  const images = [image1, image2, image3];
+  const images = [image1, diplome1, diplome2, image2, image3];
 
   const nextImage = () => {
     setCurrentImageIndex((prev) => (prev + 1) % images.length);

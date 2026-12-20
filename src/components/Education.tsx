@@ -1,4 +1,5 @@
 import React from 'react';
+import ceremonie from '../images/ceremonie.jpg';
 
 const Education = () => {
   const educations = [
@@ -77,6 +78,19 @@ const Education = () => {
         </p>
       </div>
       
+      <div
+        className="relative rounded-lg overflow-hidden shadow-md mb-12 h-64 md:h-80 bg-cover bg-center"
+        style={{ backgroundImage: `url(${ceremonie})` }}
+        role="img"
+        aria-label="Cérémonie de remise des diplômes de la Faculté des Sciences de Montpellier"
+      >
+        <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/30 to-transparent" />
+        <div className="absolute bottom-0 left-0 p-6 text-white">
+          <p className="text-sm font-medium opacity-90">Faculté des Sciences, Université de Montpellier</p>
+          <p className="text-2xl md:text-3xl font-bold">Diplômée du double Master 2, promotion 2026</p>
+        </div>
+      </div>
+
       <div className="grid md:grid-cols-2 gap-8">
         <div>
           <h3 className="text-2xl font-bold text-gray-800 mb-6">Éducation</h3>
