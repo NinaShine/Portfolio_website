@@ -3,6 +3,28 @@ import React from 'react';
 const Experience = () => {
   const experiences = [
     {
+      title: 'Alternante Automatisation de la livraison agile',
+      company: 'Sanofi, Île-de-France · MSc 2 Data & IA for Business (Inseec)',
+      period: 'Septembre 2026 - Aujourd\'hui (alternance)',
+      description: [
+        'Automatisation de la documentation de livraison agile (spécifications, plans et rapports de release, notes de version) grâce à l\'IA générative',
+        'Conception et diffusion d\'un questionnaire Streamlit anonyme auprès des équipes (Scrum Masters, Product Owners, développeurs, qualité) pour mesurer le temps passé sur chaque document',
+        'Identification des documents et des étapes à automatiser en priorité à partir des sources existantes (Jira, Confluence)'
+      ]
+    },
+    {
+      title: 'Alternante Data Analyst – Produits digitaux',
+      company: 'Sanofi, Île-de-France · Master 2 IA & Sciences des Données (Université de Montpellier)',
+      period: 'Janvier 2026 - Août 2026 (alternance)',
+      description: [
+        'Développement de dashboards accélérés par Snowflake Cortex AI et Streamlit pour le suivi en temps réel des KPIs des produits digitaux',
+        'Conception et optimisation de requêtes SQL complexes sur Snowflake',
+        'Automatisation des analyses récurrentes de déviations du système SESAM, réduisant le temps de traitement manuel',
+        'Analyse des incidents IT et création de tableaux de bord Power BI interactifs pour en suivre les tendances',
+        'Participation à un hackathon Sanofi'
+      ]
+    },
+    {
       title: 'Stagiaire en Few Shot Learning',
       company: 'LIRMM - Laboratoire d\'informatique, de robotique et de microélectronique de Montpellier',
       period: 'Juin 2024 - Juillet 2024 (6 semaines)',
@@ -29,7 +51,7 @@ const Experience = () => {
       <div className="text-center mb-12">
         <h2 className="section-title">Expérience professionnelle</h2>
         <p className="text-gray-600 max-w-2xl mx-auto">
-          Mon parcours professionnel dans le développement web, l'intelligence artificielle et les technologies numériques.
+          Mon parcours professionnel en data, intelligence artificielle et automatisation.
         </p>
       </div>
       

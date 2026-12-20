@@ -11,13 +11,13 @@ const Footer = () => {
           <div className="mb-6 md:mb-0">
             <h3 className="text-2xl font-bold mb-2">Nina SALHI</h3>
             <p className="text-gray-400">
-              Développeuse Full Stack & IA
+              Consultante Data & IA
             </p>
           </div>
           
           <div className="flex space-x-6">
             <a 
-              href="https://github.com/nina-salhi" 
+              href="https://github.com/NinaShine" 
               target="_blank" 
               rel="noopener noreferrer"
               className="text-gray-400 hover:text-white transition-colors"
@@ -33,7 +33,7 @@ const Footer = () => {
               <Linkedin size={24} />
             </a>
             <a 
-              href="mailto:nina.salhi08@gmail.com" 
+              href="mailto:salhinina.pro@gmail.com" 
               className="text-gray-400 hover:text-white transition-colors"
             >
               <Mail size={24} />

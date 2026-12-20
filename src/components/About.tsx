@@ -25,10 +25,9 @@ const About = () => {
           <h1 className="about-name">
             Bonjour, je suis Nina SALHI
           </h1>
-          <h2 className="about-title">22 ans</h2>
+          <h2 className="about-title">Consultante Data & IA | Data Engineer</h2>
           <p className="about-description">
-          Actuellement en double Master 1 en <strong>Intelligence Artificielle & Sciences des Données</strong> et <strong>Management des Sciences Numériques</strong>,
-           je suis passionnée par l’analyse de données, le développement et l’optimisation des systèmes intelligents.  Je suis à la <strong>recherche d’une alternance</strong> pour <strong>septembre 2025</strong>  en tant que <strong>Data Analyst, Data Engineer ou Développeuse Fullstack</strong>. Curieuse, rigoureuse et autonome, je souhaite mettre mes compétences au service d’une entreprise innovante.
+            En <strong>MSc 2 Data & IA for Business à l'Inseec</strong> et en alternance chez <strong>Sanofi</strong>, j'automatise la documentation de livraison agile grâce à l'IA. Diplômée d'un double Master 2 (<strong>IA & Sciences des Données</strong> et <strong>Management, Technologies et Sciences</strong>), j'ai été Data Analyst sur les produits digitaux de Sanofi (Snowflake, Cortex AI, Streamlit, Power BI). Je recherche un <strong>CDI en conseil Data & IA</strong> pour transformer des enjeux métiers en solutions concrètes.
           </p>
           
           <div className="about-cta-container">
@@ -40,7 +39,7 @@ const About = () => {
               Me contacter
             </a>
             <a 
-              href="/cv-data-engineer-SALHI-NINA.pdf" 
+              href="/CV_Nina_Salhi_Consultante_Data_IA.pdf" 
               target="_blank" 
               className="cta-button secondary-cta"
             >

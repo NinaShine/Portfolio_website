@@ -3,10 +3,16 @@ import React from 'react';
 const Education = () => {
   const educations = [
     {
-      degree: 'Double Master',
+      degree: 'MSc 2 Data & IA for Business',
+      institution: 'Inseec',
+      period: '2026 - 2027 (En cours)',
+      description: 'En alternance chez Sanofi : automatisation de la livraison agile et de la documentation avec l\'IA.'
+    },
+    {
+      degree: 'Double Master 2',
       institution: 'Université de Montpellier & IAE Montpellier',
-      period: '2024 - 2025 (En cours)',
-      description: '1- M1 Intelligence Artificielle et Sciences des Données (Faculté des sciences)\n2- M1 Management Technologies et sciences (École Universitaire de management de Montpellier)'
+      period: '2024 - 2026',
+      description: '1- Master Intelligence Artificielle et Sciences des Données (Faculté des sciences)\n2- Master Management, Technologies et Sciences (IAE Montpellier)\nAlternance chez Sanofi en Master 2.'
     },
     {
       degree: 'Bachelor en Informatique',

@@ -12,7 +12,7 @@ const Skills = () => {
     },
     {
       title: 'Outils & Technologies',
-      skills: ['Git', 'Docker', 'Kubernetes', 'Terraform', 'CI/CD', 'Big Data (HADOOP, Spark, Snowflake)', 'Power BI', 'Business Object', 'Cloud Computing (AWS, Azure, GCP)', 'JIRA']
+      skills: ['Git', 'Docker', 'Kubernetes', 'Terraform', 'CI/CD', 'Big Data (HADOOP, Spark, Snowflake)', 'Snowflake Cortex AI', 'Streamlit', 'Power BI', 'Business Object', 'Cloud Computing (AWS, Azure, GCP)', 'JIRA']
     },
     {
       title: 'Bases de données',
