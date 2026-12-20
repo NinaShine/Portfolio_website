@@ -1,7 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
+import { useLang, LangSwitch } from '../i18n';
 
 const Header = () => {
+  const { t } = useLang();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -19,12 +21,12 @@ const Header = () => {
   };
 
   const navLinks = [
-    { name: 'À propos', href: '#about' },
-    { name: 'Compétences', href: '#skills' },
-    { name: 'Cas d\'étude', href: '#case-studies' },
-    { name: 'Projets', href: '#projects' },
-    { name: 'Expérience', href: '#experience' },
-    { name: 'Formation', href: '#education' },
+    { name: t('À propos', 'About'), href: '#about' },
+    { name: t('Compétences', 'Skills'), href: '#skills' },
+    { name: t('Cas d\'étude', 'Case studies'), href: '#case-studies' },
+    { name: t('Projets', 'Projects'), href: '#projects' },
+    { name: t('Expérience', 'Experience'), href: '#experience' },
+    { name: t('Formation', 'Education'), href: '#education' },
     { name: 'Contact', href: '#contact' },
   ];
 
@@ -51,13 +53,19 @@ const Header = () => {
           ))}
         </nav>
         
+        <LangSwitch className="hidden md:flex" />
+
         {/* Mobile Menu Button */}
+        <div className="md:hidden flex items-center gap-2">
+        <LangSwitch />
         <button 
-          className="md:hidden text-gray-700 focus:outline-none"
+          className="text-gray-700 focus:outline-none"
           onClick={toggleMenu}
+          aria-label="Menu"
         >
           {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
+        </div>
       </div>
       
       {/* Mobile Navigation */}

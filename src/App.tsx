@@ -9,9 +9,11 @@ import Experience from './components/Experience';
 import Education from './components/Education';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import { LangProvider } from './i18n';
 
 function App() {
   return (
+    <LangProvider>
     <div className="min-h-screen bg-gray-50">
       <Header />
       <main className="max-w-5xl mx-auto px-4 py-8">
@@ -25,6 +27,7 @@ function App() {
       </main>
       <Footer />
     </div>
+    </LangProvider>
   );
 }
 
