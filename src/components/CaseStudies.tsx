@@ -86,7 +86,7 @@ const caseStudies: CaseStudy[] = [
     tools: ['Snowflake', 'Streamlit', 'CoCo (IA Snowflake)', 'Agile'],
   },
   {
-    context: 'Inseec · MSc 2 · Projet de groupe (nov. 2026)',
+    context: 'INSEEC Paris · MSc 2 · Projet de groupe (nov. 2026)',
     title: 'Label Emmaüs : le brief data de l\'ouverture aux particuliers vendeurs',
     problem:
       'Label Emmaüs, la boutique en ligne solidaire d\'Emmaüs, a vu son activité baisser de 6 % en 2024 face à Vinted. La plateforme prévoit de s\'ouvrir aux particuliers vendeurs en 2027, en commençant par le textile, sans prendre les ventes des 180 structures solidaires qui vendent déjà.',
@@ -100,7 +100,7 @@ const caseStudies: CaseStudy[] = [
     tools: ['Data marketing', 'Brief data', 'RGPD', 'IA générative'],
   },
   {
-    context: 'Inseec · MSc 2 · Statistiques décisionnelles',
+    context: 'INSEEC Paris · MSc 2 · Statistiques décisionnelles',
     title: 'Ombrelle Assurances : qui cibler pour vendre l\'assurance habitation',
     problem:
       'Un assureur veut passer de 1,4 à 1,7 contrat par client. Sa campagne test sur 18 000 clients a converti moins de 5 %, et le budget 2027 ne couvre pas les 310 000 clients qui n\'ont qu\'une assurance auto.',
@@ -113,7 +113,7 @@ const caseStudies: CaseStudy[] = [
     tools: ['Python', 'Régression logistique', 'Scoring'],
   },
   {
-    context: 'Inseec · MSc 2 · Data preparation',
+    context: 'INSEEC Paris · MSc 2 · Data preparation',
     title: 'Les Embruns : exploiter les avis clients de 12 hôtels',
     problem:
       'Les directeurs d\'hôtels lisaient les avis à la main. Chaque plateforme note sur sa propre échelle et les textes arrivent bruts (caractères cassés, publicités, doublons).',
@@ -126,7 +126,7 @@ const caseStudies: CaseStudy[] = [
     tools: ['Python', 'Pandas', 'Regex', 'TF-IDF', 'Scikit-learn'],
   },
   {
-    context: 'Inseec · MSc 2 · Data mining',
+    context: 'INSEEC Paris · MSc 2 · Data mining',
     title: 'Online Retail II : data mining sur un million de transactions',
     problem:
       'Répondre à une question métier d\'un site e-commerce britannique à partir de plus d\'un million de transactions réelles (2009-2011).',
@@ -139,7 +139,7 @@ const caseStudies: CaseStudy[] = [
     tools: ['Python', 'Apriori', 'K-Means', 'Notebook'],
   },
   {
-    context: 'Inseec · MSc 2 · Web analytics',
+    context: 'INSEEC Paris · MSc 2 · Web analytics',
     title: 'Divezone : diviser par deux un budget marketing de 800 000 $',
     problem:
       'Le dirigeant d\'un site de plongée dépense 800 000 $ par an en marketing et veut descendre à 400 000 $ maximum, alors que ses équipes demandent de doubler le budget.',
@@ -162,7 +162,7 @@ const gradientText: React.CSSProperties = {
 
 const groups = [
   { title: 'En entreprise, chez Sanofi', filter: (cs: CaseStudy) => cs.context.startsWith('Sanofi') },
-  { title: 'Cas clients en MSc 2 à l\'Inseec', filter: (cs: CaseStudy) => cs.context.startsWith('Inseec') },
+  { title: 'Cas clients en MSc 2 à l\'INSEEC Paris', filter: (cs: CaseStudy) => cs.context.startsWith('INSEEC') },
 ];
 
 const CaseCard = ({ cs }: { cs: CaseStudy }) => (

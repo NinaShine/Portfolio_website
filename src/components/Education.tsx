@@ -3,8 +3,8 @@ import React from 'react';
 const Education = () => {
   const educations = [
     {
-      degree: 'MSc 2 Data & IA for Business',
-      institution: 'Inseec',
+      degree: 'MSc 2 Data Management & AI for Business',
+      institution: 'INSEEC Paris',
       period: '2026 - 2027 (En cours)',
       description: 'En alternance chez Sanofi : automatisation de la livraison agile et de la documentation avec l\'IA.'
     },

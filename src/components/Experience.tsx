@@ -4,7 +4,7 @@ const Experience = () => {
   const experiences = [
     {
       title: 'Alternante Automatisation de la livraison agile',
-      company: 'Sanofi, Île-de-France · MSc 2 Data & IA for Business (Inseec)',
+      company: 'Sanofi, Île-de-France · MSc 2 Data Management & AI for Business (INSEEC Paris)',
       period: 'Septembre 2026 - Septembre 2027 (alternance)',
       description: [
         'Automatisation de la documentation de livraison agile (spécifications, plans et rapports de release, notes de version) grâce à l\'IA générative',
