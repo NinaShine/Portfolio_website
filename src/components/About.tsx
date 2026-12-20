@@ -29,7 +29,7 @@ const About = () => {
           </h1>
           <h2 className="about-title">Diplômée en Data, IA & Management</h2>
           <p className="about-description">
-            En <strong>MSc 2 Data Management & AI for Business à l'INSEEC Paris</strong> et en alternance chez <strong>Sanofi</strong>, j'automatise la documentation de livraison agile grâce à l'IA. Diplômée d'un double Master 2 (<strong>IA & Sciences des Données</strong> et <strong>Management, Technologies et Sciences</strong>), j'ai été Data Analyst sur les produits digitaux de Sanofi (Snowflake, Cortex AI, Streamlit, Power BI). Je recherche un <strong>CDI en conseil Data & IA</strong> pour transformer des enjeux métiers en solutions concrètes.
+            En <strong>MSc 2 Data Management & AI for Business à l'INSEEC Paris</strong> et en alternance chez <strong>Sanofi</strong>, j'automatise la documentation de livraison agile grâce à l'IA. Diplômée du <strong>Master 2 Intelligence Artificielle et Sciences des Données</strong> (Université de Montpellier), complété par un Master 2 Management, Technologies et Sciences (IAE Montpellier), j'ai été Data Analyst sur les produits digitaux de Sanofi (Snowflake, Cortex AI, Streamlit, Power BI). Je recherche un <strong>CDI en conseil Data & IA</strong> pour transformer des enjeux métiers en solutions concrètes.
           </p>
           
           <div className="about-cta-container">
