@@ -16,7 +16,7 @@ const Experience = () => {
     {
       title: 'Alternante Data Analyst – Produits digitaux',
       company: 'Sanofi, Île-de-France · Master 2 IA & Sciences des Données (Université de Montpellier)',
-      period: 'Janvier 2026 - Août 2026 (alternance)',
+      period: 'Septembre 2025 - Août 2026 (alternance)',
       description: [
         'Développement de dashboards accélérés par Snowflake Cortex AI et Streamlit pour le suivi en temps réel des KPIs des produits digitaux',
         'Conception et optimisation de requêtes SQL complexes sur Snowflake',

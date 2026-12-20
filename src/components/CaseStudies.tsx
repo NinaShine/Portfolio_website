@@ -39,7 +39,7 @@ const caseStudies: CaseStudy[] = [
     githubUrl: 'https://github.com/NinaShine/questionnaire_documentation',
   },
   {
-    context: 'Sanofi · Alternance Master 2 (2026)',
+    context: 'Sanofi · Alternance Master 2 (2025-2026)',
     title: 'Dashboards KPI temps réel pour les produits digitaux',
     problem:
       'Les équipes produit avaient besoin de suivre en temps réel les indicateurs de leurs produits digitaux.',
@@ -51,7 +51,7 @@ const caseStudies: CaseStudy[] = [
     tools: ['Snowflake', 'Cortex AI', 'Streamlit', 'SQL'],
   },
   {
-    context: 'Sanofi · Alternance Master 2 (2026)',
+    context: 'Sanofi · Alternance Master 2 (2025-2026)',
     title: 'Automatiser l\'analyse des déviations SESAM',
     problem: 'Les analyses de déviations du système SESAM étaient récurrentes et faites à la main.',
     approach: [
@@ -62,7 +62,7 @@ const caseStudies: CaseStudy[] = [
     tools: ['SQL', 'Automatisation'],
   },
   {
-    context: 'Sanofi · Alternance Master 2 (2026)',
+    context: 'Sanofi · Alternance Master 2 (2025-2026)',
     title: 'Piloter les incidents IT avec Power BI',
     problem: 'Les incidents IT étaient suivis sans vue d\'ensemble des tendances.',
     approach: [
