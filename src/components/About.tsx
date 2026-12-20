@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { useLang } from '../i18n';
 import { FileText, Github, Linkedin, Mail, ChevronLeft, ChevronRight } from 'lucide-react';
 
-import image1 from '../images/image1.png'; 
 import diplome1 from '../images/diplome1.jpg';
 import diplome2 from '../images/diplome2.jpg';
 
@@ -10,7 +9,7 @@ const About = () => {
   const { t, lang } = useLang();
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
-  const images = [image1, diplome1, diplome2];
+  const images = [diplome2, diplome1];
 
   const nextImage = () => {
     setCurrentImageIndex((prev) => (prev + 1) % images.length);
