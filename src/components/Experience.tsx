@@ -5,11 +5,12 @@ const Experience = () => {
     {
       title: 'Alternante Automatisation de la livraison agile',
       company: 'Sanofi, Île-de-France · MSc 2 Data & IA for Business (Inseec)',
-      period: 'Septembre 2026 - Aujourd\'hui (alternance)',
+      period: 'Septembre 2026 - Septembre 2027 (alternance)',
       description: [
         'Automatisation de la documentation de livraison agile (spécifications, plans et rapports de release, notes de version) grâce à l\'IA générative',
         'Conception et diffusion d\'un questionnaire Streamlit anonyme auprès des équipes (Scrum Masters, Product Owners, développeurs, qualité) pour mesurer le temps passé sur chaque document',
-        'Identification des documents et des étapes à automatiser en priorité à partir des sources existantes (Jira, Confluence)'
+        'Identification des documents et des étapes à automatiser en priorité à partir des sources existantes (Jira, Confluence)',
+        'Experte data analyst au MES Hackathon : accompagnement de deux équipes pour créer des applications Streamlit sur Snowflake avec CoCo, l\'IA de Snowflake'
       ]
     },
     {
@@ -20,8 +21,7 @@ const Experience = () => {
         'Développement de dashboards accélérés par Snowflake Cortex AI et Streamlit pour le suivi en temps réel des KPIs des produits digitaux',
         'Conception et optimisation de requêtes SQL complexes sur Snowflake',
         'Automatisation des analyses récurrentes de déviations du système SESAM, réduisant le temps de traitement manuel',
-        'Analyse des incidents IT et création de tableaux de bord Power BI interactifs pour en suivre les tendances',
-        'Participation à un hackathon Sanofi'
+        'Analyse des incidents IT et création de tableaux de bord Power BI interactifs pour en suivre les tendances'
       ]
     },
     {
